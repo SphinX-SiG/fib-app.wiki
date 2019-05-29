@@ -1,3 +1,4 @@
 Welcome to the fib-app wiki!
-- [x] Step one
-- [ ] Step two
+|      | Title                              | col1   | col2      |
+| ---- | ---------------------------------- | ------ | --------- |
+| 1    | Things to do                       |   [x]  |           |
