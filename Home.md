@@ -1,3 +1,3 @@
 Welcome to the fib-app wiki!
-[ ] Hi!
+  [   ]  Hi!
 [x] Nope
