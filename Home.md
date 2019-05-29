@@ -1,3 +1,3 @@
 Welcome to the fib-app wiki!
-- [ ] Step one
+- [x] Step one
 - [ ] Step two
